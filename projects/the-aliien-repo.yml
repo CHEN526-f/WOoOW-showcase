@@ -1,3 +1,5 @@
 repo: "sd5913/The-Aliien-Repo"
 title: "BothPls"
 description: "Make a poll, share a choice and see what others think."
+action: play
+link: "https://the-aliien-repo-oqpi.vercel.app/"
