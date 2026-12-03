@@ -1,5 +1,7 @@
 repo: "sd5913/321-Serve-"
 title: "321 Serve!"
-description: "Grill to the beat in the rhythm game’s fourth level."
+description: "A playful rhythm game where kitchen actions become music. Watch, listen and repeat each pattern on the beat—catch, plate, grill and shape with keyboard or touch controls."
+image: "assets/321-serve-cover.webp"
+image_alt: "Three cheerful sushi characters on a round clock beside the 321 Serve! logo on a red background."
 action: play
-link: "https://sd5913.github.io/321-Serve-/level04/"
+link: "https://sd5913.github.io/321-Serve-/"
