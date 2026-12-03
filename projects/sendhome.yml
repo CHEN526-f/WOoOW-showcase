@@ -1,5 +1,7 @@
 repo: "sd5913/sendhome"
 title: "Send Fish Home"
-description: "Get three fish home through a series of platform puzzles."
+description: "Switch between three fish of different weights to solve nine physics puzzles, solo or in LAN co-op."
+image: "assets/sendhome-codesk.jpg"
+image_alt: "Painted underwater title screen with a wooden signpost menu and three cartoon fish."
 action: play
-link: "https://sd5913.github.io/sendhome/game/?level=level-1"
+link: "https://sd5913.github.io/sendhome/"
