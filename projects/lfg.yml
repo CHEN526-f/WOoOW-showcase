@@ -1,3 +1,7 @@
 repo: "sd5913/LFG"
 title: "After Closing"
-description: "Escape a museum in a bilingual game with gesture controls."
+description: "Sneak past guards, mimic statues with your webcam, crack a treasure chest with hand gestures, and escape in this bilingual pixel-art stealth game."
+image: "assets/after-closing.webp"
+image_alt: "A masked thief holds a green gem beside an open chest as a guard shines a flashlight through the museum at night."
+action: play
+link: https://sd5913.github.io/LFG/
