@@ -1,3 +1,5 @@
 repo: "sd5913/PythonFinal"
 title: "Dark Campaign"
-description: "A multiplayer space board game with hidden fleets."
+description: "Command a hidden fleet, deduce enemy ship roles and protect your mothership in a space strategy board game. Requires 2–4 players, each with a GitHub account."
+action: play
+link: https://pythonfinal-online.ruiyixuan2.workers.dev
