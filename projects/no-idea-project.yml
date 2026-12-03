@@ -1,5 +1,7 @@
 repo: "sd5913/No-Idea-project"
 title: "Elemental Journey"
-description: "Reshape a puzzle world using four elements."
+description: "Master fire, water, earth and grass to reshape the world. Explore 30 puzzle-filled levels across forests, ice caverns and volcanoes, and recover three lost elemental cores."
+image: "assets/elemental-journey-showcase-final.webp"
+image_alt: "A pixel-art mage overlooking forest ruins, icy mountains and a glowing volcano beneath the Elemental Journey title."
 action: play
 link: "https://sd5913.github.io/No-Idea-project/"
