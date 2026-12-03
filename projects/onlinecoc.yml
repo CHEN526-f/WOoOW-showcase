@@ -1,2 +1,7 @@
 repo: "sd5913/OnlineCOC"
 title: "OnlineCOC"
+description: "Host a tabletop RPG on Windows x64. Explore Stumpsville with friends in a browser, or try both roles on one PC. As game master, you can review rules drafted by AI."
+image: "assets/onlinecoc-stumpsville.webp"
+image_alt: "A mouse in a green cloak stands beside a pond, looking across a courtyard of homes built into a tree stump."
+action: download
+link: "https://github.com/sd5913/OnlineCOC/releases/download/v0.1.0-preview.3/OnlineCOC-Win64-v0.1.0-preview.3.zip"
