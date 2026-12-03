@@ -1,2 +1,7 @@
-repo: "sd5913/the-fright-before-christmas"
-title: "the-fright-before-christmas"
+repo: sd5913/the-fright-before-christmas
+title: The Fright Before Christmas
+description: A recreation of a classic flash game.
+image: assets/elemental-journey.webp
+image_alt: A tiny explorer on a jungle pathway.
+action: play
+link: https://tfbc.darketomaly.com
