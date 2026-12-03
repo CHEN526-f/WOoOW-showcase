@@ -1,2 +1,7 @@
 repo: "sd5913/Crazy-Thursday"
-title: "Crazy-Thursday"
+title: "Eat by Face · Crazy Thursday"
+description: "Use facial expressions to accept food, refuse strange objects, and recover from a bad bite in an uncanny hospital. Camera required for facial controls. Keyboard demo available."
+image: assets/crazy-thursday.jpg
+image_alt: "A smiling nurse offers a cactus on a spoon beside the pixel-art title Eat by Face."
+action: play
+link: https://sd5913.github.io/Crazy-Thursday/
