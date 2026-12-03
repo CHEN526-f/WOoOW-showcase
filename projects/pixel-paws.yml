@@ -1,2 +1,7 @@
 repo: "sd5913/Pixel-Paws"
 title: "Pixel Paws"
+description: "Play as a mischievous cat: dash across tabletops, swat everyday objects to the floor, and rack up points and achievements."
+image: "assets/pixel-paws.jpg"
+image_alt: "A calico cat on a pink gingham tabletop surrounded by pastries and baking tools."
+action: play
+link: "https://sd5913.github.io/Pixel-Paws/play.html"
