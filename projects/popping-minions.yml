@@ -1,5 +1,7 @@
 repo: "sd5913/Popping-Minions"
 title: "Next Stop: The Open Wild"
-description: "Explore four 3D chapters. Keyboard first; camera controls optional."
+description: "Run through four 3D worlds, dodge obstacles, and discover new paths after setbacks. Play with a keyboard or optional webcam hand controls."
+image: "assets/popping-minions.jpg"
+image_alt: "A textured countryside scene with a bicycle beside a cottage, a wooden path toward a village, haystacks, and a hanging lantern."
 action: play
 link: "https://popping-minions-open-wild-v6.youmihh7702.chatgpt.site/"
