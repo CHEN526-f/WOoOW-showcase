@@ -1,7 +1,7 @@
 repo: "sd5913/The-Loudest-WER-"
 title: "The Loudest WER!"
 description: "Create a pixel pet band, arrange animal calls into songs, then save and export your music. Try built-in pets without signing in, or upload and record your own sounds."
-image: "assets/the-loudest-wer-studio.jpg"
+image: "assets/the-loudest-wer-home.jpg"
 image_alt: "Pixel dogs and a cat on a neon music stage beside song creation and export controls."
 action: "play"
 link: "https://loudest-wer-worker.26062155g.workers.dev/index.html"
