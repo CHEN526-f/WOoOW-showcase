@@ -1,2 +1,7 @@
 repo: "sd5913/BrainMining"
-title: "BrainMining"
+title: "WOoOW"
+description: "Imagination opens up, inspiration emerges! A mysterious first-person mining game."
+image: "assets/wooow-cover.png"
+image_alt: "A first-person mining scene from WOoOW."
+action: play
+link: "https://store.steampowered.com/app/5506030/"
